@@ -2,7 +2,7 @@ import { Inject, Injectable, NotFoundException } from "@nestjs/common";
 import { AcessorioRepository } from "./repositories/acessorio.repository.interface";
 import { CreateAcessorioDto } from "./dto/create-acessorio.dto";
 import { UpdateAcessorioDto } from "./dto/update-acessorio.dto";
-import { Acessorio } from "./entities/acessorio.entity";
+import { Acessorio } from "@prisma/client";
 
 
 @Injectable()

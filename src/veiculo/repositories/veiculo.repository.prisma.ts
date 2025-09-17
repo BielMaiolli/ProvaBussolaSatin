@@ -1,9 +1,9 @@
 import { Injectable } from '@nestjs/common';
 import { PrismaService } from '../../prisma/prisma.service';
 import { VeiculoRepository } from './veiculo.repository.interface';
-import { Veiculo } from '../entities/veiculo.entity';
 import { CreateVeiculoDto } from '../dto/create-veiculo.dto';
 import { UpdateVeiculoDto } from '../dto/update-veiculo.dto';
+import { Veiculo } from '@prisma/client';
 
 @Injectable()
 export class VeiculoRepositoryPrisma implements VeiculoRepository  {
@@ -12,12 +12,18 @@ export class VeiculoRepositoryPrisma implements VeiculoRepository  {
   async findAll(): Promise<Veiculo[]> {
     return this.prisma.veiculo.findMany({
       orderBy: { createdAt: 'desc' },
+      include: {
+        acessorio: true,
+      }
     });
   }
 
   async findById(id: string): Promise<Veiculo | null> {
     return this.prisma.veiculo.findUnique({
       where: { id },
+      include: {
+        acessorio: true,
+      }
     });
   }
 

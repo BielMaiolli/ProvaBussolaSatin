@@ -1,6 +1,4 @@
-import { Type } from "class-transformer"
-import { IsArray, IsDefined, IsNotEmpty, IsNumber, IsOptional, IsString, ValidateNested } from "class-validator"
-import { CreateAcessorioDto } from "src/acessorio/dto/create-acessorio.dto"
+import { IsDefined, IsNotEmpty, IsNumber, IsString } from "class-validator"
 
 export class CreateVeiculoDto {
     
@@ -18,10 +16,4 @@ export class CreateVeiculoDto {
     @IsNotEmpty()
     @IsDefined()
     placa: string
-
-    @IsArray()
-    @IsOptional()
-    @ValidateNested({ each: true })
-    @Type(() => CreateAcessorioDto)
-    acessorio: CreateAcessorioDto[]
 }

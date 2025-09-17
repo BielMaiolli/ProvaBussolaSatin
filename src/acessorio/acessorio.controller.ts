@@ -1,8 +1,8 @@
 import { Body, Controller, Delete, Get, Param, Patch, Post } from "@nestjs/common";
 import { AcessorioService } from "./acessorio.service";
-import { Acessorio } from "./entities/acessorio.entity";
 import { CreateAcessorioDto } from "./dto/create-acessorio.dto";
 import { UpdateAcessorioDto } from "./dto/update-acessorio.dto";
+import { Acessorio } from "@prisma/client";
 
 
 @Controller('acessorio')

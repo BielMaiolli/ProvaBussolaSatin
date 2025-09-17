@@ -1,6 +1,6 @@
+import { Acessorio } from "@prisma/client";
 import { CreateAcessorioDto } from "../dto/create-acessorio.dto";
 import { UpdateAcessorioDto } from "../dto/update-acessorio.dto";
-import { Acessorio } from "../entities/acessorio.entity";
 
 
 export abstract class AcessorioRepository {

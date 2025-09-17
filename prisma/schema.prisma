@@ -6,7 +6,6 @@
 
 generator client {
   provider = "prisma-client-js"
-  output   = "../generated/prisma"
 }
 
 datasource db {
@@ -31,7 +30,7 @@ model Acessorio {
   id String @id @default(cuid())
   nome String
   veiculoId String
-  veiculo Veiculo @relation(fields: [veiculoId], references: [id])
+  veiculo Veiculo @relation(fields: [veiculoId], references: [id], onDelete: Cascade)
   createdAt DateTime  @default(now())
   updatedAt DateTime  @updatedAt
 

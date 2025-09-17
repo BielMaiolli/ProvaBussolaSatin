@@ -1,8 +1,8 @@
 import { Body, Controller, Delete, Get, Param, Patch, Post } from "@nestjs/common";
 import { VeiculoService } from "./veiculo.service";
-import { Veiculo } from "./entities/veiculo.entity";
 import { CreateVeiculoDto } from "./dto/create-veiculo.dto";
 import { UpdateVeiculoDto } from "./dto/update-veiculo.dto";
+import { Veiculo } from "@prisma/client";
 
 
 @Controller('veiculo')

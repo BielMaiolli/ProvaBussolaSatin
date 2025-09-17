@@ -1,8 +1,8 @@
 import { Inject, Injectable, NotFoundException } from "@nestjs/common";
 import { VeiculoRepository } from "./repositories/veiculo.repository.interface";
 import { CreateVeiculoDto } from "./dto/create-veiculo.dto";
-import { Veiculo } from "./entities/veiculo.entity";
 import { UpdateVeiculoDto } from "./dto/update-veiculo.dto";
+import { Veiculo } from "@prisma/client";
 
 @Injectable()
 export class VeiculoService {

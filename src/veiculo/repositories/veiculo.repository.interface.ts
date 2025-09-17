@@ -1,6 +1,6 @@
+import { Veiculo } from "@prisma/client";
 import { CreateVeiculoDto } from "../dto/create-veiculo.dto";
 import { UpdateVeiculoDto } from "../dto/update-veiculo.dto";
-import { Veiculo } from "../entities/veiculo.entity";
 
 export abstract class VeiculoRepository {
 
